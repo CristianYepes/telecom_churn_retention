@@ -1,0 +1,23 @@
+# Data: Company A's data is confidential course material (see data/README.md)
+data/*
+!data/README.md
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+catboost_info/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

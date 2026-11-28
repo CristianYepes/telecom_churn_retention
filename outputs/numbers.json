@@ -1,0 +1,706 @@
+{
+ "figure_font": {
+  "value": "Avenir",
+  "source": "analysis.py · style",
+  "kind": "config"
+ },
+ "n_customers": {
+  "value": 100000,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "n_columns": {
+  "value": 100,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "sample_churn_pct": {
+  "value": 49.56,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured",
+  "n": 100000
+ },
+ "missing_top_pct": {
+  "value": {
+   "numbcars": 49.4,
+   "dwllsize": 38.3,
+   "HHstatin": 37.9,
+   "ownrent": 33.7,
+   "dwlltype": 31.9,
+   "lor": 30.2,
+   "income": 25.4,
+   "adults": 23.0
+  },
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "cols_missing_over_20pct": {
+  "value": 9,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "eqpdays_negative": {
+  "value": 133,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured",
+  "note": "in the raw CSV; load_and_join sets them to NaN"
+ },
+ "rev_nan": {
+  "value": 357,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "rev_negative": {
+  "value": 5,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "rev_p99": {
+  "value": 227.89,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "rev_median": {
+  "value": 48.2,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "rev_mean": {
+  "value": 58.72,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "area_top": {
+  "value": {
+   "NEW YORK CITY AREA": 11098,
+   "LOS ANGELES AREA": 6636,
+   "DC/MARYLAND/VIRGINIA AREA": 6567,
+   "MIDWEST AREA": 6346,
+   "SOUTHWEST AREA": 6187
+  },
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "n_areas": {
+  "value": 19,
+  "source": "analysis.py · eda_quality",
+  "kind": "measured"
+ },
+ "or_m11_vs_m7_9": {
+  "value": 4.12,
+  "source": "analysis.py · eda_months",
+  "kind": "measured",
+  "n": [
+   8029,
+   12773
+  ],
+  "ci95": [
+   3.88,
+   4.37
+  ]
+ },
+ "or_m11_12_vs_m7_9": {
+  "value": 3.88,
+  "source": "analysis.py · eda_months",
+  "kind": "measured",
+  "n": [
+   14062,
+   12773
+  ],
+  "ci95": [
+   3.69,
+   4.08
+  ]
+ },
+ "n_m11_12": {
+  "value": 14062,
+  "source": "analysis.py · eda_months",
+  "kind": "measured"
+ },
+ "oversampling_factor": {
+  "value": 24.8,
+  "source": "analysis.py · eda_months",
+  "kind": "measured",
+  "note": "sample churn / assumed real churn (2%)"
+ },
+ "estimated_real_churn_m7_9_pct": {
+  "value": 0.9,
+  "source": "analysis.py · eda_months",
+  "kind": "measured",
+  "note": "monthly churn corrected to 2% (Elkan 2001)"
+ },
+ "estimated_real_churn_m11_12_pct": {
+  "value": 3.5,
+  "source": "analysis.py · eda_months",
+  "kind": "measured",
+  "note": "monthly churn corrected to 2% (Elkan 2001)"
+ },
+ "sample_pct_m11_12": {
+  "value": 14.1,
+  "source": "analysis.py · eda_months",
+  "kind": "measured"
+ },
+ "or_by_month_6_30": {
+  "value": {
+   "6": 1.38,
+   "7": 1.1,
+   "8": 0.99,
+   "9": 0.89,
+   "10": 1.49,
+   "11": 4.12,
+   "12": 3.58,
+   "13": 2.75,
+   "14": 2.49,
+   "15": 2.43,
+   "16": 2.3,
+   "17": 2.35,
+   "18": 2.3,
+   "19": 2.14,
+   "20": 2.41,
+   "21": 2.15,
+   "22": 2.22,
+   "23": 2.36,
+   "24": 2.34,
+   "25": 2.06,
+   "26": 2.15,
+   "27": 2.3,
+   "28": 2.4,
+   "29": 2.22,
+   "30": 2.42
+  },
+  "source": "analysis.py · eda_months",
+  "kind": "measured",
+  "n": {
+   "6": 1295,
+   "7": 4979,
+   "8": 3728,
+   "9": 4066,
+   "10": 4313,
+   "11": 8029,
+   "12": 6033,
+   "13": 5651,
+   "14": 4552,
+   "15": 3835,
+   "16": 3600,
+   "17": 3505,
+   "18": 3020,
+   "19": 3895,
+   "20": 2789,
+   "21": 3561,
+   "22": 2508,
+   "23": 3623,
+   "24": 2329,
+   "25": 3071,
+   "26": 1929,
+   "27": 1883,
+   "28": 1545,
+   "29": 1781,
+   "30": 1365
+  }
+ },
+ "or_band_phone_vs_over13_new": {
+  "value": {
+   "≤10|new": {
+    "or": 0.68,
+    "n": 16952
+   },
+   "≤10|old": {
+    "or": 1.74,
+    "n": 1409
+   },
+   "11–13|new": {
+    "or": 2.06,
+    "n": 4879
+   },
+   "11–13|old": {
+    "or": 2.35,
+    "n": 14807
+   },
+   ">13|new": {
+    "or": 1.0,
+    "n": 18124
+   },
+   ">13|old": {
+    "or": 1.71,
+    "n": 43695
+   }
+  },
+  "source": "analysis.py · eda_handset",
+  "kind": "measured"
+ },
+ "or_old_vs_new_phone_over13": {
+  "value": 1.71,
+  "source": "analysis.py · eda_handset",
+  "kind": "measured",
+  "n": [
+   43695,
+   18124
+  ],
+  "ci95": [
+   1.65,
+   1.77
+  ]
+ },
+ "corr_months_eqpdays": {
+  "value": 0.485,
+  "source": "analysis.py · eda_handset",
+  "kind": "measured"
+ },
+ "or_usage_drop_q1_vs_q3": {
+  "value": 1.13,
+  "source": "analysis.py · eda_usage",
+  "kind": "measured",
+  "n": [
+   19850,
+   19821
+  ],
+  "ci95": [
+   1.09,
+   1.18
+  ]
+ },
+ "or_change_mou_quintiles_vs_q3": {
+  "value": [
+   1.13,
+   0.94,
+   1.0,
+   0.81,
+   0.84
+  ],
+  "source": "analysis.py · eda_usage",
+  "kind": "measured"
+ },
+ "change_mou_q1_cutoff": {
+  "value": -119.5,
+  "source": "analysis.py · eda_usage",
+  "kind": "measured",
+  "note": "upper bound of quintile 1 (minutes/month vs the 3-month average)"
+ },
+ "or_overage_yes_vs_no": {
+  "value": 1.03,
+  "source": "analysis.py · eda_ruled_out",
+  "kind": "measured"
+ },
+ "or_customer_care_yes_vs_no": {
+  "value": 0.82,
+  "source": "analysis.py · eda_ruled_out",
+  "kind": "measured"
+ },
+ "or_drops_raw_q5_vs_q1": {
+  "value": 0.81,
+  "source": "analysis.py · eda_ruled_out",
+  "kind": "measured"
+ },
+ "or_drops_per_attempt_q5_vs_q1": {
+  "value": 1.21,
+  "source": "analysis.py · eda_ruled_out",
+  "kind": "measured"
+ },
+ "cv_auc_baseline": {
+  "value": 0.5,
+  "source": "analysis.py · model",
+  "kind": "definition"
+ },
+ "cv_auc_lr": {
+  "value": 0.6332472570176801,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "mean": 0.6332472570176801,
+  "std": 0.0008166116776916085,
+  "folds": [
+   0.6340855139325495,
+   0.6334856385279801,
+   0.6324430763918358,
+   0.6340833834172117,
+   0.6321386728188232
+  ]
+ },
+ "cv_auc_lgbm_no_features": {
+  "value": 0.6992218860233103,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "mean": 0.6992218860233103,
+  "std": 0.0024438634083189304,
+  "folds": [
+   0.6961202393409157,
+   0.7030784560083353,
+   0.6971192149120028,
+   0.6997551190364182,
+   0.7000364008188793
+  ]
+ },
+ "cv_auc_xgb": {
+  "value": 0.7049843689260052,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "mean": 0.7049843689260052,
+  "std": 0.002906109264327158,
+  "folds": [
+   0.7014387468987527,
+   0.7101713228674279,
+   0.705007665793639,
+   0.7049783085202118,
+   0.7033258005499946
+  ]
+ },
+ "cv_auc_lgbm": {
+  "value": 0.7061593680913862,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "mean": 0.7061593680913862,
+  "std": 0.0029021139601141505,
+  "folds": [
+   0.7026530838119138,
+   0.7113185697025408,
+   0.7062229399044662,
+   0.7062292203908271,
+   0.7043730266471835
+  ]
+ },
+ "cv_auc_lgbm_rep": {
+  "value": 0.7061593680913862,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "mean": 0.7061593680913862,
+  "std": 0.0029021139601141505,
+  "folds": [
+   0.7026530838119138,
+   0.7113185697025408,
+   0.7062229399044662,
+   0.7062292203908271,
+   0.7043730266471835
+  ]
+ },
+ "delta_auc_features": {
+  "value": 0.0069,
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "chosen_model": {
+  "value": "LightGBM",
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "rule": "the better of LightGBM and XGBoost, only if it beats logistic regression by 0.01 AUC or more"
+ },
+ "univariate_auc_max": {
+  "value": 0.574,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "feature": "eqpdays"
+ },
+ "churn_by_decile": {
+  "value": [
+   0.1811,
+   0.2935,
+   0.3687,
+   0.4219,
+   0.4778,
+   0.5229,
+   0.5713,
+   0.6245,
+   0.6806,
+   0.8139
+  ],
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "note": "sample rates"
+ },
+ "oof_mean": {
+  "value": 0.4957,
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "brier": {
+  "value": 0.2173,
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "accuracy_threshold_05": {
+  "value": 0.6472,
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "note": "only for comparison with the tutorial's 0.6368"
+ },
+ "pi_r": {
+  "value": 0.02,
+  "source": "analysis.py · assumption",
+  "kind": "assumption",
+  "reference": "[1] FCC 2003: 1.5-3% a month"
+ },
+ "p_r_weighted_mean": {
+  "value": 0.01969,
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "capture_top10_pop": {
+  "value": 0.294,
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "capture_top20_pop": {
+  "value": 0.456,
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "lever_weights": {
+  "value": {
+   "Account and credit": 0.0894,
+   "Billing and plan": 0.1462,
+   "Contract cycle": 0.0856,
+   "Handset": 0.1654,
+   "Household (not actionable)": 0.1441,
+   "Network quality": 0.0511,
+   "Usage": 0.3181
+  },
+  "source": "analysis.py · model",
+  "kind": "measured",
+  "note": "mean |SHAP| grouped by lever"
+ },
+ "top10_features_shap": {
+  "value": {
+   "usage_trend": 0.2021,
+   "eqpdays": 0.1898,
+   "months": 0.1448,
+   "hnd_price": 0.0812,
+   "crclscod": 0.0804,
+   "totmrc_Mean": 0.0795,
+   "area": 0.0712,
+   "uniqsubs": 0.0711,
+   "lor": 0.0685,
+   "avgqty": 0.066
+  },
+  "source": "analysis.py · model",
+  "kind": "measured"
+ },
+ "assumptions": {
+  "value": {
+   "pi_r": {
+    "base": 0.02,
+    "range": [
+     0.009,
+     0.03
+    ],
+    "source": "[1] FCC 2003; [4] Verizon 2025"
+   },
+   "margin": {
+    "base": 0.4,
+    "range": [
+     0.3,
+     0.45
+    ],
+    "source": "[4] Verizon 43.0%, [5] AT&T 43.4% EBITDA"
+   },
+   "horizon_months": {
+    "base": 36,
+    "range": [
+     24,
+     50
+    ],
+    "source": "discounted expected life: 2% churn/month and 7-10% a year -> 35-38 months; 50 undiscounted"
+   },
+   "s": {
+    "base": 0.2,
+    "range": [
+     0.05,
+     0.4
+    ],
+    "source": "assumption; same value as the example in [9]"
+   },
+   "a": {
+    "base": 0.3,
+    "range": [
+     0.2,
+     0.6
+    ],
+    "source": "assumption"
+   },
+   "c_contact": {
+    "base": 2.0,
+    "range": [
+     1.0,
+     5.0
+    ],
+    "source": "assumption: digital contact, phone call only for the highest-value customers"
+   },
+   "c_offer_renewal": {
+    "base": 50.0,
+    "range": [
+     25.0,
+     100.0
+    ],
+    "source": "assumption: renewal credit"
+   },
+   "c_offer_upgrade": {
+    "base": 100.0,
+    "range": [
+     50.0,
+     150.0
+    ],
+    "source": "median hnd_price = 99.99 in the data"
+   }
+  },
+  "source": "analysis.py · business",
+  "kind": "assumption",
+  "status": "fixed on 2026-11-28"
+ },
+ "play_renewal": {
+  "value": {
+   "customers": 491.2922,
+   "saved": 6.843,
+   "benefit": 11776.3715,
+   "cost": 8351.9668,
+   "net": 3424.4047,
+   "eligible": 20366.8052,
+   "expected_churners": 34.215,
+   "break_even_s": 0.1418,
+   "target_churn": 0.0696,
+   "ab_n_per_group": 9735
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "note": "per monthly cycle, population of 100,000 customers"
+ },
+ "play_upgrade": {
+  "value": {
+   "customers": 44.1459,
+   "saved": 0.9615,
+   "benefit": 1799.4511,
+   "cost": 1412.6687,
+   "net": 386.7824,
+   "eligible": 39673.0691,
+   "expected_churners": 4.8077,
+   "break_even_s": 0.157,
+   "target_churn": 0.1089,
+   "ab_n_per_group": 4847
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "note": "per monthly cycle, population of 100,000 customers"
+ },
+ "total_plays": {
+  "value": {
+   "customers": 535.4381,
+   "saved": 7.8045,
+   "benefit": 13575.8226,
+   "cost": 9764.6356,
+   "net": 3811.1871,
+   "churn_after": 0.0199,
+   "net_first_year": 41479.6385
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "note": "net_first_year = Renewal x 12 cycles (the window refills every month) + Upgrade once"
+ },
+ "all_vs_model": {
+  "value": {
+   "renewal": {
+    "all": -257308.8,
+    "model": 3424.4,
+    "customers_all": 20366.81
+   },
+   "upgrade": {
+    "all": -1130811.46,
+    "model": 386.78,
+    "customers_all": 39673.07
+   }
+  },
+  "source": "analysis.py · business",
+  "kind": "measured"
+ },
+ "all_total_net": {
+  "value": -1388120.26,
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "note": "both plays offered to every eligible customer, per monthly cycle and 100,000 customers"
+ },
+ "tornado": {
+  "value": {
+   "base": 3811.19,
+   "c_contact": [
+    581.41,
+    -1275.33
+   ],
+   "c_offer_upgrade": [
+    2594.14,
+    -317.12
+   ],
+   "margin": [
+    -2534.77,
+    1912.34
+   ],
+   "a": [
+    4867.45,
+    -3369.11
+   ],
+   "c_offer_renewal": [
+    7548.3,
+    -2989.42
+   ],
+   "horizon_months": [
+    -3056.06,
+    7578.18
+   ],
+   "pi_r": [
+    -3707.4,
+    10080.65
+   ],
+   "s": [
+    -3810.63,
+    29404.54
+   ]
+  },
+  "source": "analysis.py · business",
+  "kind": "measured"
+ },
+ "monte_carlo_recalibrated": {
+  "value": {
+   "p_net_positive": 0.9952,
+   "mean": 4431.89,
+   "p10": 22.15,
+   "p50": 1463.31,
+   "p90": 12425.69,
+   "n": 10000
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "note": "after the pilot: only customers who pay off with the measured parameters are contacted"
+ },
+ "monte_carlo": {
+  "value": {
+   "p_net_positive": 0.507,
+   "mean": 387.74,
+   "p10": -8395.09,
+   "p50": 112.62,
+   "p90": 9663.83,
+   "n": 10000
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "distribution": "triangular with mode at the base value; fixed customers chosen with the base case"
+ },
+ "pilot": {
+  "value": {
+   "months": 3,
+   "customers_per_group": 803,
+   "group_churn": 0.0729,
+   "min_detectable_s": 0.45,
+   "budget": 14646.95
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "note": "per 100,000 customers"
+ },
+ "monte_carlo_uniform": {
+  "value": {
+   "p_net_positive": 0.4128,
+   "mean": -1555.3,
+   "p10": -14406.83,
+   "p50": -2208.06,
+   "p90": 12074.02,
+   "n": 10000
+  },
+  "source": "analysis.py · business",
+  "kind": "measured",
+  "distribution": "uniform over the range (more pessimistic: the ranges are not centred on the base)"
+ }
+}
